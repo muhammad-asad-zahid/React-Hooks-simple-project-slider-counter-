@@ -1,0 +1,35 @@
+
+
+
+
+
+.container {
+  display : flex;
+  flex-direction: row;
+   width: 99vw;
+  justify-content: space-between;
+  background-color: white;
+  justify-items: center;
+
+  color : black;
+
+
+  padding-top : 20px;
+  color:white;
+  height: 99vh;
+
+   
+
+}
+
+button{
+  width: 75px;
+  height: 75px;
+ 
+  align-self: center;
+  background-color: yellow;
+  margin: 10px;
+  border-radius: 100px;
+  border: 1px solid rgb(229, 233, 12)f0c;
+
+}
